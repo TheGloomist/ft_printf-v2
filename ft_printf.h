@@ -6,7 +6,7 @@
 /*   By: iazaitce <iazaitce@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/11/14 18:16:10 by iazaitce      #+#    #+#                 */
-/*   Updated: 2025/11/14 18:25:14 by iazaitce      ########   odam.nl         */
+/*   Updated: 2025/11/20 15:03:38 by iazaitce      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,9 +19,9 @@ int	ft_printf(const char *format, ...);
 int	ft_strlen(char *str);
 int	print_str(char *str);
 int	print_char(int c);
-int	print_nbr(long int n);
+int	print_num(long int n);
 int	print_unsigned_dec(unsigned int n);
-int	print_lhex(unsigned long n);
+int	print_lowhex(unsigned long n);
 int	print_uphex(unsigned int n);
 int	print_pointer(unsigned long n);
 

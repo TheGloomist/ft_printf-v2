@@ -6,7 +6,7 @@
 /*   By: iazaitce <iazaitce@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/11/14 18:23:06 by iazaitce      #+#    #+#                 */
-/*   Updated: 2025/11/14 18:24:14 by iazaitce      ########   odam.nl         */
+/*   Updated: 2025/11/20 15:03:52 by iazaitce      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,16 +16,16 @@ int	print_pointer(unsigned long n)
 {
 	if (n == 0)
 		return (write(1, "(nil)", 5));
-	return (write(1, "0x", 2) + print_lhex(n));
+	return (write(1, "0x", 2) + print_lowhex(n));
 }
 
-int	print_lhex(unsigned long n)
+int	print_lowhex(unsigned long n)
 {
 	char	*hex_str_low;
 
 	hex_str_low = "0123456789abcdef";
 	if (n > 15)
-		return (print_lhex(n / 16) + print_lhex(n % 16));
+		return (print_lowhex(n / 16) + print_lowhex(n % 16));
 	return (write(1, &hex_str_low[n], 1));
 }
 
