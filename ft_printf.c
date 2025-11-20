@@ -6,13 +6,13 @@
 /*   By: iazaitce <iazaitce@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/07/23 19:03:49 by iazaitce      #+#    #+#                 */
-/*   Updated: 2025/11/20 15:09:32 by iazaitce      ########   odam.nl         */
+/*   Updated: 2025/11/20 16:15:05 by iazaitce      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-static int	check_conv(va_list args, char format)
+static int	conversion_check(va_list args, char format)
 {
 	if (format == 'c')
 		return (print_char(va_arg(args, int)));
@@ -47,7 +47,7 @@ int	ft_printf(const char *format, ...)
 		if (format[i] == '%')
 		{
 			i++;
-			return_value += check_conv(args, format[i]);
+			return_value += conversion_check(args, format[i]);
 		}
 		else
 			return_value += write(1, &format[i], 1);

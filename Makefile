@@ -6,12 +6,12 @@
 #    By: iazaitce <iazaitce@student.codam.nl>         +#+                      #
 #                                                    +#+                       #
 #    Created: 2025/11/14 18:18:46 by iazaitce      #+#    #+#                  #
-#    Updated: 2025/11/14 18:24:45 by iazaitce      ########   odam.nl          #
+#    Updated: 2025/11/20 16:40:52 by iazaitce      ########   odam.nl          #
 #                                                                              #
 # **************************************************************************** #
 
 NAME = libftprintf.a
-CC = gcc
+CC = cc
 CFLAGS = -Wall -Wextra -Werror
 
 SRC = ft_printf.c \
